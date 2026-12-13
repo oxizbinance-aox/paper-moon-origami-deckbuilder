@@ -4,9 +4,9 @@
 
 A complete, bright, single-file deckbuilder roguelike in the Slay-the-Spire
 tradition, re-themed as origami under a paper moon. No build step, no
-dependencies — open `index.html` and play a full run in ~10 minutes.
+dependencies — open `game/index.html` and play a full run in ~10 minutes.
 
-![Combat — hand, Energy, intents](screenshots/combat.jpg)
+![Combat — hand, Energy, intents](screenshots/1-combat.jpg)
 
 ## How to play
 
@@ -20,9 +20,9 @@ dependencies — open `index.html` and play a full run in ~10 minutes.
    beat elites for **relics**, rest to heal or upgrade, shop to buy/remove,
    gamble at events — then face **The Eclipse Unfolded** on floor 7.
 
-![Branching map](screenshots/map.jpg)
-![Boss phase 2](screenshots/boss.jpg)
-![Deck viewer](screenshots/deck.jpg)
+![Branching map](screenshots/2-map.jpg)
+![Boss phase 2](screenshots/3-boss.jpg)
+![Deck viewer](screenshots/4-deck.jpg)
 
 ## What's inside (every claim is in the code)
 
@@ -48,9 +48,9 @@ dependencies — open `index.html` and play a full run in ~10 minutes.
 ## Run / verify
 
 ```bash
-# play: just open index.html in a browser
+# play: just open game/index.html in a browser
 node main.ts            # prints the dossier, emits dist/ (cwd-independent)
-node main.ts --selftest # 11/11 checks: pool size, systems, screenshots
+MAKEFUN_OUTPUT_DIR=out node main.ts # writes out/game, out/screenshots, out/dossier.json
 ```
 
 Balance was verified with a greedy autoplay bot across 8 seeds: it reaches
@@ -60,9 +60,9 @@ is exactly the skill the game rewards.
 
 ## Files
 
-- `index.html` — the whole game (HTML/CSS/JS, zero dependencies)
+- `game/index.html` — the whole game (HTML/CSS/JS, zero dependencies)
 - `main.ts` — entrypoint/dossier/self-test, resolves paths from its own dir
-- `screenshots/` — map, combat, boss, reward, deck (1280×1240, real gameplay)
+- `screenshots/` — combat, map, boss, deck (real gameplay)
 - `transcript.md` — build log for this entry
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
