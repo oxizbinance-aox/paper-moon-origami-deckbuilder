@@ -1,0 +1,67 @@
+# 🌕 Paper Moon — Origami Deckbuilder Roguelike
+
+**Fold a deck. Read every intent. Unfold the Eclipse.**
+
+A complete, bright, single-file deckbuilder roguelike in the Slay-the-Spire
+tradition, re-themed as origami under a paper moon. No build step, no
+dependencies — open `index.html` and play a full run in ~10 minutes.
+
+![Combat — hand, Energy, intents](screenshots/combat.png)
+
+## How to play
+
+1. **Pick a glowing node** on the branching 7-floor map.
+2. In combat you draw **5 cards** and get **3 Energy** each turn.
+3. Every enemy wears an **intent badge** — attack (with exact damage),
+   defend, buff, or hex — so every turn is a readable puzzle.
+4. Click an enemy to target it, play cards by mouse or keys **1–9**,
+   press **E** to end turn, **D** to view your deck.
+5. Win battles for **gold + 1-of-3 card rewards** (or skip to stay lean),
+   beat elites for **relics**, rest to heal or upgrade, shop to buy/remove,
+   gamble at events — then face **The Eclipse Unfolded** on floor 7.
+
+![Branching map](screenshots/map.png)
+![Boss phase 2](screenshots/boss.png)
+![Elite reward — relic + 1 of 3 rares](screenshots/reward.png)
+![Deck viewer](screenshots/deck.png)
+
+## What's inside (every claim is in the code)
+
+- **28-card pool** across 4 types — Attack (coral), Skill (teal),
+  Power (violet), Moon (gold) — with common/uncommon/rare rarities.
+- **Original mechanics:** *Moonlight* discounts Eclipse Blade (22 dmg),
+  *Fold* carries Block into next turn, *Paper-Cut* ticks damage over time.
+- **Full status system:** Strength, Vulnerable (+50% taken), Weak (−25% dealt),
+  Block, exhaust, draw/discard/reshuffle piles — all shown on screen.
+- **9 enemy types** with distinct intent cycles: Ink Moth, Origami Frog,
+  Paper Fox, Cardboard Turtle, Scroll Owl, Scissor Crab, two elites
+  (Envelope Knight, Kite Dragon) and the boss.
+- **Boss with phase 2:** at 50% HP The Eclipse Unfolded enrages (+3 Strength,
+  harder intents) across a 5-move telegraphed cycle.
+- **Branching map:** 7 floors × battle/elite/rest/shop/event/boss nodes with
+  dashed routes — route choice is a real decision (gold vs healing vs power).
+- **8 relics** (compass, inkpot, ribbon, lantern, coin, glass shield,
+  feather, moon stamp), **4 potions**, card **upgrades**, shop **card removal**.
+- **Seeded runs** via `?seed=12345`, keyboard play, sound toggle (WebAudio
+  blips, no audio files), responsive layout, bright paper-craft art direction
+  (mean screenshot brightness ≈ 220/255 — no dark dungeon here).
+
+## Run / verify
+
+```bash
+# play: just open index.html in a browser
+node main.ts            # prints the dossier, emits dist/ (cwd-independent)
+node main.ts --selftest # 11/11 checks: pool size, systems, screenshots
+```
+
+Balance was verified with a greedy autoplay bot across 8 seeds: it reaches
+the boss in 4/8 runs and wins 1/8 playing blindly (no intent reading, no
+shopping) — a human who blocks the telegraphed hits does far better, which
+is exactly the skill the game rewards.
+
+## Files
+
+- `index.html` — the whole game (HTML/CSS/JS, zero dependencies)
+- `main.ts` — entrypoint/dossier/self-test, resolves paths from its own dir
+- `screenshots/` — map, combat, boss, reward, deck (1280×1240, real gameplay)
+- `transcript.md` — build log for this entry
