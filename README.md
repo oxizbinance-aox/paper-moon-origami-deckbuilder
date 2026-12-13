@@ -6,7 +6,7 @@ A complete, bright, single-file deckbuilder roguelike in the Slay-the-Spire
 tradition, re-themed as origami under a paper moon. No build step, no
 dependencies — open `index.html` and play a full run in ~10 minutes.
 
-![Combat — hand, Energy, intents](screenshots/combat.png)
+![Combat — hand, Energy, intents](screenshots/combat.jpg)
 
 ## How to play
 
@@ -20,10 +20,9 @@ dependencies — open `index.html` and play a full run in ~10 minutes.
    beat elites for **relics**, rest to heal or upgrade, shop to buy/remove,
    gamble at events — then face **The Eclipse Unfolded** on floor 7.
 
-![Branching map](screenshots/map.png)
-![Boss phase 2](screenshots/boss.png)
-![Elite reward — relic + 1 of 3 rares](screenshots/reward.png)
-![Deck viewer](screenshots/deck.png)
+![Branching map](screenshots/map.jpg)
+![Boss phase 2](screenshots/boss.jpg)
+![Deck viewer](screenshots/deck.jpg)
 
 ## What's inside (every claim is in the code)
 
@@ -65,3 +64,7 @@ is exactly the skill the game rewards.
 - `main.ts` — entrypoint/dossier/self-test, resolves paths from its own dir
 - `screenshots/` — map, combat, boss, reward, deck (1280×1240, real gameplay)
 - `transcript.md` — build log for this entry
+
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/oxizbinance-aox/paper-moon-origami-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/oxizbinance-aox/paper-moon-origami-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
